@@ -18,10 +18,10 @@ export function Navigation() {
           </div>
 
           <div className="hidden md:flex items-center gap-8 text-sm font-medium">
-            <Link href="#features" className="hover:text-primary transition-colors">Beneficios</Link>
-            <Link href="#evidence" className="hover:text-primary transition-colors">Evidencia</Link>
+            <Link href="#features" className="hover:text-primary transition-colors">Capacidades</Link>
+            <Link href="#evidence" className="hover:text-primary transition-colors">Arquitectura MCP</Link>
             <Link href="#pricing" className="hover:text-primary transition-colors">Planes</Link>
-            <Link href="#founders" className="hover:text-primary transition-colors">Fundadores</Link>
+            <Link href="#founders" className="hover:text-primary transition-colors">Acceso</Link>
             <Button size="sm" className="bg-primary text-primary-foreground" asChild>
               <a href="#founders">Solicitar Acceso</a>
             </Button>

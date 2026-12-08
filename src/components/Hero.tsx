@@ -27,34 +27,42 @@ export function Hero() {
           <div className="space-y-8 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-sm font-medium">
               <Sparkles className="h-4 w-4" />
-              <span>LAU: Local Agentic Utility</span>
+              <span>LAU &bull; Infraestructura MCP Patrimonial</span>
             </div>
             
-            <h1 className="text-5xl lg:text-6xl font-extrabold tracking-tight text-primary leading-[1.1]">
-              Tu Patrimonio, Bajo tu <span className="text-accent">Propio Control</span>.
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-primary leading-[1.08]">
+              El sistema operativo patrimonial para la <span className="text-accent">era de la IA</span>.
             </h1>
             
-            <p className="text-xl text-muted-foreground leading-relaxed">
-              Activa a tu experto financiero digital. Una infraestructura privada que ha generado un 20% de retorno anual durante los últimos 3 años, optimizando tus inversiones con matemáticas avanzadas.
+            <p className="text-xl font-semibold text-primary leading-snug">
+              LAU convierte cualquier LLM en un asesor patrimonial cuantitativo.
+            </p>
+
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Optimización de patrimonio, control de riesgo, protección frente a inflación y simulación de escenarios — conectado a tu IA sobre tu propia infraestructura.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="h-12 px-8 text-lg bg-primary" onClick={scrollToWaitlist}>
-                Solicitar Acceso Founder
+                Conectar mi Agente IA
               </Button>
               <Button size="lg" variant="outline" className="h-12 px-8 text-lg border-primary text-primary hover:bg-primary/5" asChild>
-                <a href="#evidence">Ver Rendimiento Histórico</a>
+                <a href="#evidence">Ver Simulación Real</a>
               </Button>
             </div>
 
-            <div className="flex items-center gap-8 pt-4">
-              <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                <ShieldCheck className="h-5 w-5 text-accent" />
-                <span>Privacidad Total</span>
+            <div className="flex flex-wrap items-center gap-5 pt-2 text-sm text-muted-foreground">
+              <div className="flex items-center gap-2">
+                <ShieldCheck className="h-4 w-4 text-accent shrink-0" />
+                <span>No custodia tu dinero</span>
               </div>
-              <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                <LineChart className="h-5 w-5 text-accent" />
-                <span>Retorno del 20% Anual</span>
+              <div className="flex items-center gap-2">
+                <LineChart className="h-4 w-4 text-accent shrink-0" />
+                <span>No es trading ni robo-advisor</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <ShieldCheck className="h-4 w-4 text-accent shrink-0" />
+                <span>Corre en tu nube o en local</span>
               </div>
             </div>
           </div>

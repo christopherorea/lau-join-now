@@ -4,32 +4,32 @@ import { Check, Shield, TrendingUp, Laptop } from "lucide-react";
 
 const plans = [
   {
-    name: "Plan Lite",
-    price: "$775",
-    suffix: "MXN",
-    description: "Para usuarios que quieren el asistente en nuestra nube segura, disponible 24/7.",
-    features: ["Costo por uso o $1,500 MXN Intensivo", "Acceso en cualquier dispositivo", "Soporte estándar", "Nube privada dedicada"],
-    cta: "Comenzar Lite",
+    name: "Acceso MCP + Dashboard",
+    price: "Suscripción",
+    suffix: "Stripe",
+    description: "Conecta Claude, Cursor o Copilot a LAU MCP y accede al Dashboard cuantitativo con tu API Key.",
+    features: ["API Key instantánea vía Stripe", "Simulador de escenarios y riesgo", "Proyección real con inflación", "Alertas de compra o reserva"],
+    cta: "Comenzar con Stripe",
     icon: Shield,
     featured: false
   },
   {
-    name: "Plan Pro",
+    name: "Plan Patrimonial Pro",
     price: "Gestión",
-    suffix: "por Resultados",
-    description: "Modelo autosustentable. Solo cobramos honorarios si superas el 6% anual.",
-    features: ["Capital mínimo $150k MXN", "Gestión activa automatizada", "Honorarios basados en éxito", "Reportes semanales detallados"],
-    cta: "Solicitar Gestión Pro",
+    suffix: "Cuantitativa",
+    description: "Para portafolios que buscan optimizar asignación, controlar apalancamiento LTV y proteger su patrimonio.",
+    features: ["Optimización eficiente de activos", "4 Reglas de Oro anti-liquidación", "Rebalanceo por umbrales", "Soporte prioritario"],
+    cta: "Solicitar Acceso Pro",
     icon: TrendingUp,
     featured: true
   },
   {
-    name: "Plan Elite",
+    name: "Plan Soberano",
     price: "Propia",
     suffix: "Infraestructura",
-    description: "Instalamos tu propia inteligencia en un servidor físico en tu hogar u oficina.",
-    features: ["25% de descuento a fundadores", "Soporte técnico prioritario", "Actualizaciones vitalicias", "Soberanía total de datos"],
-    cta: "Instalar Servidor Elite",
+    description: "Despliega LAU MCP en tu propio servidor local o nube privada con control total de tus datos.",
+    features: ["Docker & FastMCP listos", "SQLite / Auth local propio", "Actualizaciones del motor", "Soberanía total de datos"],
+    cta: "Desplegar Infraestructura",
     icon: Laptop,
     featured: false
   }

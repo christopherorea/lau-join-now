@@ -15,30 +15,30 @@ export function FoundersWaitlist() {
           <div className="space-y-8">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-white text-sm font-medium">
               <Star className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-              <span>Oportunidad Limitada</span>
+              <span>Programa Fundadores &bull; Acceso Temprano</span>
             </div>
             
             <h2 className="text-4xl font-extrabold tracking-tight sm:text-5xl">
-              Reserva tu lugar en la red de <span className="text-secondary underline decoration-secondary/30">Fundadores</span>.
+              Únete al Programa <span className="text-secondary underline decoration-secondary/30">Fundadores</span> de LAU.
             </h2>
             
             <p className="text-xl text-primary-foreground/80 leading-relaxed">
-              Solo abriremos 10 espacios con el 25% de descuento en la instalación de servidores físicos. Asegura tu prioridad y comienza a operar con LAU.
+              Obtén acceso temprano al motor MCP y participa directamente en el diseño de las próximas capacidades del sistema operativo patrimonial.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-6">
               <div className="flex gap-4">
                 <Crown className="h-8 w-8 text-secondary shrink-0" />
                 <div>
-                  <h4 className="font-bold text-lg">Descuento del 25%</h4>
-                  <p className="text-sm text-primary-foreground/70">En la instalación de infraestructura física propia.</p>
+                  <h4 className="font-bold text-lg">Acceso Temprano</h4>
+                  <p className="text-sm text-primary-foreground/70">Despliegue prioritario en nube privada o en tu propia infraestructura.</p>
                 </div>
               </div>
               <div className="flex gap-4">
                 <Users className="h-8 w-8 text-secondary shrink-0" />
                 <div>
-                  <h4 className="font-bold text-lg">Grupo VIP Beta</h4>
-                  <p className="text-sm text-primary-foreground/70">Influencia directa en el desarrollo del sistema.</p>
+                  <h4 className="font-bold text-lg">Co-diseño del Motor</h4>
+                  <p className="text-sm text-primary-foreground/70">Participación directa en el roadmap de herramientas y conectores MCP.</p>
                 </div>
               </div>
             </div>
@@ -48,9 +48,9 @@ export function FoundersWaitlist() {
             <div className="flex flex-col items-center">
                <Button 
                 onClick={() => document.getElementById('form-iframe')?.scrollIntoView({ behavior: 'smooth' })}
-                className="mb-8 bg-secondary text-secondary-foreground hover:bg-secondary/90 h-14 px-10 text-xl font-bold rounded-xl shadow-lg animate-pulse"
+                className="mb-8 bg-secondary text-secondary-foreground hover:bg-secondary/90 h-14 px-10 text-xl font-bold rounded-xl shadow-lg"
               >
-                Solicita tu acceso aquí
+                Solicitar Acceso Temprano
               </Button>
             </div>
             
